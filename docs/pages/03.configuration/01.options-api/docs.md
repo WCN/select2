@@ -31,6 +31,7 @@ This is a list of all the Select2 configuration options.
 | `multiple` | boolean | `false` | This option enables multi-select (pillbox) mode. Select2 will automatically map the value of the `multiple` HTML attribute to this option during initialization. |
 | `placeholder` | string or object | `null` | Specifies the [placeholder](/placeholders) for the control. |
 | `resultsAdapter` | | `ResultsAdapter` | Used to override the built-in [ResultsAdapter](/advanced/default-adapters/results). |
+| `searchLabel` | string | `null` | Label text for the search box. In single selects it is shown as a visible label above the search field in the dropdown; in multiple selects it is used as the `aria-label` of the inline search field. If unset, the translated `search` message is used as a hidden `aria-label`. Can be set with the `data-search-label` attribute. |
 | `selectionAdapter` | | `SingleSelection` or `MultipleSelection`, depending on the value of `multiple`. | Used to override the built-in [SelectionAdapter](/advanced/default-adapters/selection). |
 | `selectionCssClass` | string | `''` | Adds additional CSS classes to the selection container. The helper `:all:` can be used to add all CSS classes present on the original `<select>` element. |
 | `selectOnClose` | boolean | `false` | Implements [automatic selection](/dropdown#automatic-selection) when the dropdown is closed. |
